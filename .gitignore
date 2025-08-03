@@ -1,0 +1,7 @@
+wp-content/uploads/
+wp-config.php
+.env
+*.log
+*.sql
+node_modules/
+vendor/
